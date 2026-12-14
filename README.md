@@ -1,4 +1,4 @@
-# acorn-omp-harness
+# oh-my-pi for acorn
 
 This package adds [oh-my-pi](https://github.com/can1357/oh-my-pi) (`omp`) to acorn as an agent you can
 pick. It's a manifest with no code: acorn runs `omp acp` and talks to it over ACP, the same way it
@@ -20,5 +20,4 @@ talks to any [contributed harness](https://github.com/getacorn/acorn/blob/main/d
 
 Sessions, permission requests, structured questions, model choice, resume, delegated runs, and
 workflow steps all work. `omp` sends no subagent details over ACP, so its subagents show as ordinary
-tool calls. The full capability matrix is in the
-[phase 01 record](https://github.com/getacorn/acorn/blob/e67db6f50/docs/future/pi/01-omp-harness.md).
+tool calls.
